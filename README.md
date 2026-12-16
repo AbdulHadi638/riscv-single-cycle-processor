@@ -2,6 +2,10 @@
 
 A 32-bit RISC-V single-cycle processor written in Verilog, with a matching Logisim-evolution schematic. Every instruction is fetched, decoded, executed, and written back in one clock cycle.
 
+![RV32I single-cycle processor](riscv.png)
+
+*The RV32I single-cycle processor.*
+
 ## Features
 
 - 32 general-purpose 32-bit registers (`x0` is hard-wired to zero)
@@ -72,7 +76,8 @@ Control signals produced by the control unit: `PCSel`, `ImmSel`, `RegWEn`, `BrUn
 ├── control_unit.v
 ├── tb_riscv_top.v         # testbench
 ├── program.hex            # test program (machine code, one word per line)
-└── Riscv32_logisim.circ   # Logisim-evolution version of the processor
+├── Riscv32_logisim.circ   # Logisim-evolution version of the processor
+└── risc.png               # processor screenshot shown at the top of this README
 ```
 
 ## Simulating with Icarus Verilog
